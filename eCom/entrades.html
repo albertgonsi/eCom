@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrades - eCom</title>
+    <meta name="description" content="Formulari de registre del eCom">
+</head>
+<body style="background-color:#051f2f; color:#ccc; font-family:Arial, Helvetica, sans-serif; font-size:16px; margin:30px">
+    <header>
+        <img src="img/portada.webp" width="750" alt="Portada del eCom" title="eCom">
+        <nav>
+            <ol style="list-style-type:none">
+                <li><h2><a style="color:lightblue" href="index.html">Inici</a></h2></li>
+                <li><h2><a style="color:lightblue" href="agenda.html">Agenda</a></h2></li>
+                <li><h2><a style="color:lightblue" href="entrades.html">Entrades</a></h2></li>
+            </ol>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h1>Inscripció al eCom</h1>
+            <p>Omple el formulari per reservar la teva entrada.</p>
+            <form action="IA.php" method="post">
+                <label for="nom">Nom complet:</label>
+                <input type="text" id="nom" name="nom" placeholder="Escriu el teu nom" required>
+                <br><br>
+                <label for="correu">Correu electrònic:</label>
+                <input type="email" id="correu" name="correu" placeholder="exemple@gmail.com" required>
+                <br><br>
+                <label for="entrada">Tipus d'entrada:</label>
+                <select id="entrada" name="entrada" required>
+                    <option value="general">General</option>
+                    <option value="estudiant">Estudiant</option>
+                    <option value="vip">VIP</option>
+                </select>
+                <br><br>
+                <p>Quin dia assistiràs?</p>
+                <input type="radio" id="divendres" name="dia" value="divendres" required>
+                <label for="divendres">Divendres</label>
+                <input type="radio" id="dissabte" name="dia" value="dissabte">
+                <label for="dissabte">Dissabte</label>
+                <input type="radio" id="ambdos" name="dia" value="ambdos">
+                <label for="ambdos">Ambdós dies</label>
+                <br><br>
+                <label for="necessitats">Al·lèrgies o necessitats especials:</label>
+                <br>
+                <textarea id="necessitats" name="necessitats" rows="5" cols="50"></textarea>
+                <br><br>
+                <input type="checkbox" id="condicions" name="condicions" required>
+                <label for="condicions">Accepto les condicions d'ús</label>
+                <br><br>
+                <input type="submit" value="Reservar entrada">
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>eCom 2026 - Esdeveniment fictici</p>
+        
+        <p>Pàgina creada per Albert Gonçalves</p>
+    </footer>
+</body>
+</html>

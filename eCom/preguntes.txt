@@ -1,0 +1,11 @@
+RA2-PR1 - Albert Gonçalves
+
+a) figure agrupa una imatge amb la seva descripció. figcaption indica la descripció. A diferència de img i p, les etiquetes indiquen que els dos continguts estan relacionats.
+
+b) details i summary permeten mostrar o amagar informació fent clic, sense JavaScript.
+
+c) time i datetime permeten que els navegadors i cercadors interpretin una data correctament. Exemple: <time datetime="2026-12-18">18 de desembre</time>.
+
+d) sub per als subíndexs i sup per als superíndexs. Exemple: H<sub>2</sub>O i m<sup>2</sup>.
+
+e) L'atribut download de l'etiqueta a permet descarregar un fitxer. Exemple: <a href="docs/programa.pdf" download>Descarregar</a>.

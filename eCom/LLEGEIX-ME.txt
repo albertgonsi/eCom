@@ -1,0 +1,1 @@
+Obre index.html al navegador. Projecte fictici de classe. Les imatges dels ponents són targetes provisionals. El formulari no té servidor PHP.
